@@ -2,10 +2,7 @@
   "mcpServers": {
     "tick": {
       "type": "http",
-      "url": "https://tick.flinkk.io/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_key}"
-      }
+      "url": "https://tick.flinkk.io/api/mcp"
     }
   }
 }

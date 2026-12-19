@@ -1,13 +1,13 @@
 {
   "name": "tick",
   "displayName": "Flinkk Tick",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Use your Flinkk Tick WhatsApp workspace from Claude: read and answer chats, send approved templates, look up contacts and calls, and check how messages are doing. Anything that sends asks you first.",
   "author": {
     "name": "Flinkk",
     "url": "https://tick.flinkk.io"
   },
-  "homepage": "https://tick.flinkk.io/settings/mcp",
+  "homepage": "https://tick.flinkk.io/docs/mcp",
   "repository": "https://github.com/increscotech/flinkk-tick-claude",
   "keywords": [
     "whatsapp",
@@ -17,19 +17,8 @@
     "flinkk",
     "tick"
   ],
-  "network": {
-    "hosts": [
-      "tick.flinkk.io"
-    ]
-  },
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "Tick key",
-      "description": "Your Tick key (starts with flkk_). In Tick open Settings \u2192 MCP Server and click Connect to Claude.",
-      "sensitive": true,
-      "required": true
-    }
-  },
-  "license": "MIT"
+  "license": "MIT",
+  "documentationUrl": "https://tick.flinkk.io/docs/mcp",
+  "privacyPolicyUrl": "https://tick.flinkk.io/legal/privacy",
+  "termsOfServiceUrl": "https://tick.flinkk.io/legal/terms"
 }

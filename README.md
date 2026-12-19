@@ -9,7 +9,6 @@ call the Tick API. Anything that sends a message asks you first.
 /plugin install tick@flinkk-tick
 ```
 
-Get your key in Tick under **Settings → MCP Server → Connect to Claude**, and paste it when Claude Code
-asks for **Tick key**. Details: [plugins/tick/README.md](plugins/tick/README.md) and https://tick.flinkk.io/docs/mcp.
+Then run `/mcp`, pick `tick` and choose **Authenticate** to sign in with your Tick account. Details: [plugins/tick/README.md](plugins/tick/README.md) and https://tick.flinkk.io/docs/mcp.
 
 This repository is generated from the Tick app's `plugins/tick`; it holds no application code or secrets.
