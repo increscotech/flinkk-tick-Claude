@@ -1,0 +1,12 @@
+{
+  "name": "flinkk-tick",
+  "owner": { "name": "Flinkk", "url": "https://tick.flinkk.io" },
+  "metadata": { "description": "Claude plugins for Flinkk Tick, the WhatsApp Business platform." },
+  "plugins": [
+    {
+      "name": "tick",
+      "source": "./plugins/tick",
+      "description": "Read and answer WhatsApp chats, send templates, look up contacts and calls, and check delivery from your Flinkk Tick workspace."
+    }
+  ]
+}
