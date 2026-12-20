@@ -60,7 +60,7 @@ These tools are separate from `list_flows` / `trigger_flow`, which are Tick's au
           { "type": "DatePicker", "name": "day", "label": "Date" },
           { "type": "Footer", "label": "Continue",
             "on-click-action": { "name": "navigate", "next": { "type": "screen", "name": "THANKS" },
-              "payload": { "guest_name": "${form.guest_name}" } } }
+              "payload": {} } }
         ]
       }
     },
@@ -81,5 +81,6 @@ These tools are separate from `list_flows` / `trigger_flow`, which are Tick's au
 }
 ```
 
-Fields shown with `${form.name}` are read from inputs on the same screen. Text over about 80 characters in a heading, 35 in a
+To pass an input on to the next screen, put Meta's form reference for that input's name in the payload; the
+validator says when the format is wrong. Text over about 80 characters in a heading, 35 in a
 button, or 30 in an option title will be cut or refused.
