@@ -1,7 +1,7 @@
 {
   "name": "tick",
   "displayName": "Flinkk Tick",
-  "version": "1.2.2",
+  "version": "1.2.1",
   "description": "Use your Flinkk Tick WhatsApp workspace from Claude: read and answer chats, send approved templates and small broadcasts, publish WhatsApp Flows, edit contacts and bookings, and read calls and transcripts. It sends WhatsApp messages in your business name; the README lists every tool that sends, publishes or cancels. Callers are told: Tick's AI receptionist says it is an AI and that a transcript is kept, and calls a teammate answers start with a spoken recording notice.",
   "author": {
     "name": "Flinkk",

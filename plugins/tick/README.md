@@ -4,22 +4,18 @@ Use your Tick WhatsApp workspace from Claude: read and answer chats, send approv
 up contacts and calls, run small broadcasts, and get a plain-language report. Anything that sends a
 message asks you first.
 
-## Install
+## Get started
 
-1. Nothing to copy: the plugin signs in with your Tick account.
-2. In Claude Code run:
-   ```
-   /plugin marketplace add increscotech/flinkk-tick-claude
-   /plugin install tick@flinkk-tick
-   ```
-3. Run `/mcp`, select `tick` and choose **Authenticate**: sign in to Tick, pick the workspace and approve.
-4. Ask "what's new on WhatsApp?".
+1. Add the Flinkk Tick plugin from the Claude plugin directory. Nothing to copy: it signs in with your Tick account.
+2. When Claude asks you to sign in to Tick (or from Claude Code's list of MCP servers, pick `tick` and choose
+   **Authenticate**), sign in, pick the workspace and approve.
+3. Ask "what's new on WhatsApp?".
 
 This repository is public. It holds only the plugin; the Tick app itself is closed source.
 
 ## What's inside
 
-- MCP server: Tick's hosted `/api/mcp` (HTTP), signed in with your Tick account (OAuth). The tool list comes from
+- MCP server: Tick's hosted MCP server, signed in with your Tick account (OAuth). The tool list comes from
   Tick, so new tools appear without updating the plugin.
 - Skills: `setup`, `check-chats`, `send-whatsapp`, `broadcast`, `daily-report`, `whatsapp-flows` (build, preview and publish WhatsApp Flows).
 
@@ -42,8 +38,8 @@ The `tick` server acts on your Tick workspace as you. Besides reading, its tools
 
 It cannot delete contacts, chats or messages, take or move money, or change who has access to your
 workspace. When you sign in you choose read only, reply (send and edit contacts) or full access;
-broadcasts, automations and AI agent runs need full access. To change it, clear the authentication in
-`/mcp` and sign in again. Claude Code asks before it runs any of these tools unless
+broadcasts, automations and AI agent runs need full access. To change it, clear the authentication for `tick` in
+Claude Code's MCP server list and sign in again. Claude Code asks before it runs any of these tools unless
 you have allowed the tool, and the plugin's skills confirm the exact message and recipients before sending.
 
 ## Calls and the people on them
@@ -55,4 +51,4 @@ places a call in Tick, the caller first hears a recorded notice, "Just so you kn
 so our team has a written transcript", and only then does recording start. If the notice cannot play,
 the call is not recorded. Through this plugin Claude can only read these call logs and transcripts.
 
-A connection sees one workspace only. To use another workspace, clear the authentication in `/mcp` and sign in again.
+A connection sees one workspace only. To use another workspace, clear the authentication for `tick` in Claude Code's MCP server list and sign in again.
