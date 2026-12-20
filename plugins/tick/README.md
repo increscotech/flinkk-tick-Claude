@@ -4,12 +4,7 @@ Use your Tick WhatsApp workspace from Claude: read and answer chats, send approv
 up contacts and calls, run small broadcasts, and get a plain-language report. Anything that sends a
 message asks you first.
 
-## Get started
-
-1. Add the Flinkk Tick plugin from the Claude plugin directory. Nothing to copy: it signs in with your Tick account.
-2. When Claude asks you to sign in to Tick (or from Claude Code's list of MCP servers, pick `tick` and choose
-   **Authenticate**), sign in, pick the workspace and approve.
-3. Ask "what's new on WhatsApp?".
+You sign in with your Tick account the first time Claude uses Tick; the `setup` skill walks you through it.
 
 This repository is public. It holds only the plugin; the Tick app itself is closed source.
 
