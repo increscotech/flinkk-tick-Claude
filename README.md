@@ -1,8 +1,7 @@
 # Flinkk Tick plugin for Claude Code
 
 Use your [Flinkk Tick](https://tick.flinkk.io) WhatsApp workspace from Claude: read and answer chats,
-send approved templates, look up contacts and calls, run small broadcasts, build WhatsApp Flows and
-call the Tick API. Anything that sends a message asks you first.
+send approved templates, look up contacts and calls, run small broadcasts, and build WhatsApp Flows. Anything that sends a message asks you first.
 
 ```
 /plugin marketplace add increscotech/flinkk-tick-claude
